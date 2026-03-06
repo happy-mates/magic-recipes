@@ -54,6 +54,14 @@ By passing the recipe's instructions to this workflow, it automates the kitchen 
 
 By feeding a `prompt.md` recipe into the Surdej framework, you guarantee that every feature baked in our kitchen perfectly supports your use cases and meets our Definitions of Done right out of the oven!
 
+## 🔧 Slash-kommandoer (`/happy-*`)
+
+| Kommando | Beskrivelse |
+|----------|-------------|
+| `/happy-new-recipe` | Opret en ny Surdej-modul opskrift (super prompt) med korrekt mappestruktur og skabelon |
+| `/happy-new-workflow` | Opret en ny agent-workflow med korrekt struktur og registrering |
+| `/happy-tell-me` | Forklar hvad projektet gør — giv et overblik og spørg hvad brugeren vil dykke ned i |
+
 ---
 
 **Bon Appétit! Let's get cooking and build some amazing modules together.** 🍕🥘🍰
