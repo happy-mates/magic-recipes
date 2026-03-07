@@ -22,7 +22,7 @@ Each recipe outlines a distinct new module. It clearly defines:
 
 ## 📁 How Our Cookbook is Organized
 
-To keep our digital kitchen perfectly organized, every recipe is generated into its own dedicated subfolder. 
+To keep our digital kitchen perfectly organized, every recipe is generated into its own dedicated subfolder inside the `recipies/` directory. 
 
 The structure looks like this:
 
@@ -31,13 +31,14 @@ magic-recipies/
 ├── README.md                 # You are here!
 ├── digital kitchen.png       
 ├── happy mates group.png     
-├── your-awesome-recipe/      # A subfolder generated for a new module
-│   └── prompt.md             # The actual recipe (the super prompt)
-└── another-tasty-module/
-    └── prompt.md
+└── recipies/                 # The main cookbook directory
+    ├── your-awesome-recipe/  # A subfolder generated for a new module
+    │   └── prompt.md         # The actual recipe (the super prompt)
+    └── another-tasty-module/
+        └── prompt.md
 ```
 
-Whenever a new module is conceptualized, a subfolder is created. The heart of that folder is the `prompt.md` file, which is the finished recipe ready to be executed by our AI chefs.
+Whenever a new module is conceptualized, a subfolder is created in the `recipies/` directory. The heart of that folder is the `prompt.md` file, which is the finished recipe ready to be executed by our AI chefs.
 
 ## 🚀 Cooking with Surdej (Execution)
 

@@ -21,7 +21,7 @@ All agent-related content **must** be placed under the `.happymates/` directory:
 2. **Workflows** live in `.happymates/workflows/`.
    These define concrete, step-by-step procedures that agents execute (e.g. slash-command handlers).
 
-
+3. **Recipes** (Surdej module configurations/prompts) must be placed in the `recipies/` directory at the project root.
 
 4. External agent configuration files (`.agents/`, `.github/prompts/`, etc.) should **reference** the canonical definitions in `.happymates/` rather than duplicating content.
 

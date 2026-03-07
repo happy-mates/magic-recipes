@@ -17,7 +17,7 @@ Denne workflow guider dig igennem oprettelsen af en ny "Magic Recipe" — et sup
 
 ## Kontekst
 
-- Eksisterende opskrift som reference: [`ticket-system/prompt.md`](../../ticket-system/prompt.md)
+- Eksisterende opskrift som reference: [`recipies/ticket-system/prompt.md`](../../recipies/ticket-system/prompt.md)
 - Surdej newmodule workflow: `/Users/niels/Code/surdej-v1/.surdej/agents/workflows/surdej-newmodule.md`
 - Repository-konventioner: [`.happymates/instructions/general.md`](../instructions/general.md)
 
@@ -39,10 +39,10 @@ Denne workflow guider dig igennem oprettelsen af en ny "Magic Recipe" — et sup
    - **Integrationer** — eventuelle hooks til Activity Log, Notifications, Blob Storage osv.
 
 2. **Opret opskriftsmappen.**
-   Opret mappen `<slug>/` i repository-roden.
+   Opret mappen `recipies/<slug>/` (inde i `recipies`-mappen).
 
 3. **Opret `prompt.md`.**
-   Opret filen `<slug>/prompt.md` med følgende skabelon (tilpas alle `<placeholders>`):
+   Opret filen `recipies/<slug>/prompt.md` med følgende skabelon (tilpas alle `<placeholders>`):
 
    ```markdown
    # <emoji> <Kokkens Titel> (<Kort Beskrivelse> Recipe)
@@ -108,7 +108,7 @@ Denne workflow guider dig igennem oprettelsen af en ny "Magic Recipe" — et sup
    ```
 
 4. **Opret `README.md`.**
-   Opret filen `<slug>/README.md` med følgende skabelon:
+   Opret filen `recipies/<slug>/README.md` med følgende skabelon:
 
    ```markdown
    <div align="center">
@@ -155,8 +155,8 @@ Denne workflow guider dig igennem oprettelsen af en ny "Magic Recipe" — et sup
 
 5. **Verificér resultatet.**
    Bekræft at begge filer er oprettet:
-   - [ ] `<slug>/prompt.md` eksisterer med alle sektioner udfyldt
-   - [ ] `<slug>/README.md` eksisterer med salgsbeskrivelse
+   - [ ] `recipies/<slug>/prompt.md` eksisterer med alle sektioner udfyldt
+   - [ ] `recipies/<slug>/README.md` eksisterer med salgsbeskrivelse
    - [ ] Alle `<placeholders>` er erstattet med faktisk indhold
    - [ ] `prompt.md` refererer korrekt til `surdej-newmodule.md` workflowen
    - [ ] Ekstra entity-felter er angivet i både Zod og Prisma syntaks
@@ -165,8 +165,8 @@ Denne workflow guider dig igennem oprettelsen af en ny "Magic Recipe" — et sup
    Giv en kort opsummering:
 
    ```
-   ✅ Ny opskrift oprettet: <slug>/
-   📄 Super prompt: <slug>/prompt.md
-   📖 Salgsbeskrivelse: <slug>/README.md
+   ✅ Ny opskrift oprettet: recipies/<slug>/
+   📄 Super prompt: recipies/<slug>/prompt.md
+   📖 Salgsbeskrivelse: recipies/<slug>/README.md
    🧑‍🍳 Klar til at blive kørt mod surdej-newmodule.md
    ```
